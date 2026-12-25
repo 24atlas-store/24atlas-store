@@ -4,6 +4,6 @@ Boutique de montres automatiques suisses d'occasion. Site statique, hébergé su
 
 - `montres.json` : les fiches des montres
 - `images/` : les photos
-- `build.py` : génère `index.html` et `montres/*.html`
+- `build.py` : génère `index.html`, `montres/*.html` et `accessoires/*.html`
 
 Après une modification : `python3 build.py`, puis envoyer les fichiers sur GitHub.
