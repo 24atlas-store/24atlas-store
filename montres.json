@@ -1,0 +1,474 @@
+[
+ {
+  "id": "alpina-startimer",
+  "marque": "Alpina",
+  "modele": "Startimer Pilot",
+  "prix": 2600,
+  "diametre": 44,
+  "reserve": "42 h",
+  "etat_court": "Excellent état",
+  "etat": "Excellent état pour une montre d'occasion.",
+  "intro": "Montre de pilote en édition limitée : cet exemplaire porte le numéro 3078 sur 8 888.",
+  "photos": [
+   "alpina-startimer.webp"
+  ],
+  "og": "og-alpina-startimer.jpg",
+  "boitier_px": 508,
+  "specs": [
+   [
+    "Mouvement",
+    [
+     [
+      "Calibre",
+      "Alpina AL-525 automatique"
+     ],
+     [
+      "Base",
+      "ETA 2824-2"
+     ],
+     [
+      "Rubis",
+      "26"
+     ],
+     [
+      "Fréquence",
+      "28 800 alternances/h (4 Hz)"
+     ],
+     [
+      "Réserve de marche",
+      "Environ 42 heures"
+     ],
+     [
+      "Remontage",
+      "Automatique et manuel"
+     ],
+     [
+      "Fonctions",
+      "Heures, minutes, secondes, date à 3 h"
+     ],
+     [
+      "Stop seconde",
+      "Oui"
+     ]
+    ]
+   ],
+   [
+    "Boîtier et bracelet",
+    [
+     [
+      "Boîtier",
+      "Acier inoxydable, brossé et poli"
+     ],
+     [
+      "Diamètre",
+      "44 mm"
+     ],
+     [
+      "Verre",
+      "Saphir"
+     ],
+     [
+      "Fond",
+      "Transparent, vissé"
+     ],
+     [
+      "Couronne",
+      "Vissée"
+     ],
+     [
+      "Étanchéité",
+      "100 m (10 ATM)"
+     ],
+     [
+      "Bracelet",
+      "Acier, boucle déployante"
+     ],
+     [
+      "Édition",
+      "Limitée, n° 3078/8888"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "oris-williams-f1",
+  "marque": "Oris",
+  "modele": "BMW Williams F1",
+  "prix": 2400,
+  "diametre": 40.5,
+  "reserve": "38 h",
+  "etat_court": "Traces d'usage visibles",
+  "etat": "Montre d'occasion avec des traces d'usage visibles.",
+  "intro": "Modèle Williams F1 Team Day Date de 2004, au cadran à motif orange et bleu.",
+  "photos": [
+   "oris-williams-f1.webp"
+  ],
+  "og": "og-oris-williams-f1.jpg",
+  "boitier_px": 378,
+  "specs": [
+   [
+    "Mouvement",
+    [
+     [
+      "Calibre",
+      "Oris 635 automatique"
+     ],
+     [
+      "Base",
+      "ETA 2836-2"
+     ],
+     [
+      "Rubis",
+      "25"
+     ],
+     [
+      "Fréquence",
+      "28 800 alternances/h (4 Hz)"
+     ],
+     [
+      "Réserve de marche",
+      "Environ 38 heures"
+     ],
+     [
+      "Fonctions",
+      "Heures, minutes, secondes, jour et date"
+     ],
+     [
+      "Correction",
+      "Rapide, jour et date séparés"
+     ],
+     [
+      "Stop seconde",
+      "Oui"
+     ]
+    ]
+   ],
+   [
+    "Boîtier et bracelet",
+    [
+     [
+      "Boîtier",
+      "Acier inoxydable, en plusieurs pièces"
+     ],
+     [
+      "Diamètre",
+      "40,5 mm"
+     ],
+     [
+      "Verre",
+      "Saphir plat, traitement antireflet"
+     ],
+     [
+      "Fond",
+      "Vissé, verre minéral transparent"
+     ],
+     [
+      "Étanchéité",
+      "50 m (5 bar)"
+     ],
+     [
+      "Entre-cornes",
+      "25 mm"
+     ],
+     [
+      "Bracelet",
+      "Acier inoxydable"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "tissot-seastar",
+  "marque": "Tissot",
+  "modele": "Seastar 1000 Powermatic 80",
+  "prix": 2200,
+  "diametre": null,
+  "reserve": "80 h",
+  "etat_court": "Comme neuve",
+  "etat": "Comme neuve. Aucune rayure ni marque visible sur le boîtier.",
+  "intro": "Plongeuse étanche à 300 m, avec plus de trois jours d'autonomie.",
+  "photos": [
+   "tissot-seastar.webp"
+  ],
+  "og": "og-tissot-seastar.jpg",
+  "boitier_px": null,
+  "specs": [
+   [
+    "Mouvement",
+    [
+     [
+      "Calibre",
+      "Powermatic 80.111 automatique"
+     ],
+     [
+      "Base",
+      "ETA C07.111"
+     ],
+     [
+      "Rubis",
+      "23"
+     ],
+     [
+      "Fréquence",
+      "21 600 alternances/h (3 Hz)"
+     ],
+     [
+      "Réserve de marche",
+      "Jusqu'à 80 heures"
+     ],
+     [
+      "Spiral",
+      "Nivachron, antimagnétique"
+     ],
+     [
+      "Remontage",
+      "Automatique et manuel"
+     ],
+     [
+      "Stop seconde",
+      "Oui"
+     ]
+    ]
+   ],
+   [
+    "Boîtier et bracelet",
+    [
+     [
+      "Lunette",
+      "Tournante unidirectionnelle, insert en céramique bleue"
+     ],
+     [
+      "Verre",
+      "Saphir, traitement antireflet"
+     ],
+     [
+      "Couronne et fond",
+      "Vissés"
+     ],
+     [
+      "Étanchéité",
+      "300 m (30 bar)"
+     ],
+     [
+      "Luminescence",
+      "Super-LumiNova"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "raymond-weil-nabucco",
+  "marque": "Raymond Weil",
+  "modele": "Nabucco 200 m",
+  "prix": 2000,
+  "diametre": 44,
+  "reserve": "38 h",
+  "etat_court": "Bon état",
+  "etat": "Bon état, avec des signes d'usage normaux. La lunette porte de légères rayures, visibles sur la photo.",
+  "intro": "Un boîtier de 44 mm au cadran noir texturé, étanche à 200 m.",
+  "photos": [
+   "raymond-weil-nabucco.webp"
+  ],
+  "og": "og-raymond-weil-nabucco.jpg",
+  "boitier_px": 516,
+  "specs": [
+   [
+    "Mouvement",
+    [
+     [
+      "Calibre",
+      "ETA 2824-2 automatique"
+     ],
+     [
+      "Rubis",
+      "25"
+     ],
+     [
+      "Fréquence",
+      "28 800 alternances/h (4 Hz)"
+     ],
+     [
+      "Réserve de marche",
+      "Environ 38 heures"
+     ],
+     [
+      "Remontage",
+      "Automatique et manuel"
+     ],
+     [
+      "Fonctions",
+      "Heures, minutes, secondes, date entre 4 et 5 h"
+     ],
+     [
+      "Stop seconde",
+      "Oui"
+     ]
+    ]
+   ],
+   [
+    "Boîtier et bracelet",
+    [
+     [
+      "Boîtier",
+      "Acier inoxydable"
+     ],
+     [
+      "Diamètre",
+      "44 mm"
+     ],
+     [
+      "Épaisseur",
+      "Environ 12 mm"
+     ],
+     [
+      "Verre",
+      "Saphir"
+     ],
+     [
+      "Couronne",
+      "Vissée"
+     ],
+     [
+      "Étanchéité",
+      "200 m (20 bar)"
+     ],
+     [
+      "Cadran",
+      "Noir texturé, index et aiguilles luminescents"
+     ],
+     [
+      "Bracelet",
+      "Acier, poli et brossé"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "hamilton-x-wind",
+  "marque": "Hamilton",
+  "modele": "Khaki Aviation X-Wind",
+  "prix": 2000,
+  "diametre": 45,
+  "reserve": "80 h",
+  "etat_court": "Comme neuve",
+  "etat": "État impeccable, comme neuve.",
+  "intro": "Montre de pilote noire, avec calculateur d'angle de dérive actionné par les couronnes et la lunette.",
+  "photos": [
+   "hamilton-x-wind.webp"
+  ],
+  "og": "og-hamilton-x-wind.jpg",
+  "boitier_px": 490,
+  "specs": [
+   [
+    "Mouvement",
+    [
+     [
+      "Calibre",
+      "Hamilton H-30 automatique"
+     ],
+     [
+      "Rubis",
+      "25"
+     ],
+     [
+      "Fréquence",
+      "21 600 alternances/h (3 Hz)"
+     ],
+     [
+      "Réserve de marche",
+      "Jusqu'à 80 heures"
+     ],
+     [
+      "Remontage",
+      "Automatique et manuel"
+     ],
+     [
+      "Fonctions",
+      "Jour et date à 9 h, angle de dérive"
+     ],
+     [
+      "Stop seconde",
+      "Oui"
+     ]
+    ]
+   ],
+   [
+    "Boîtier et bracelet",
+    [
+     [
+      "Boîtier",
+      "Acier 316L, revêtement PVD noir"
+     ],
+     [
+      "Diamètre",
+      "45 mm, hors couronnes"
+     ],
+     [
+      "Épaisseur",
+      "12,8 mm"
+     ],
+     [
+      "Entre-cornes",
+      "22 mm"
+     ],
+     [
+      "Verre",
+      "Saphir, traitement antireflet"
+     ],
+     [
+      "Fond",
+      "Vissé, saphir transparent"
+     ],
+     [
+      "Étanchéité",
+      "100 m (10 bar)"
+     ],
+     [
+      "Luminescence",
+      "Super-LumiNova"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "hamilton-jazzmaster",
+  "marque": "Hamilton",
+  "modele": "Jazzmaster Viewmatic",
+  "prix": 1300,
+  "diametre": 40,
+  "reserve": "",
+  "etat_court": "",
+  "etat": "",
+  "intro": "",
+  "photos": [
+   "hamilton-jazzmaster.webp"
+  ],
+  "og": "og-hamilton-jazzmaster.jpg",
+  "boitier_px": null,
+  "specs": [],
+  "vendue": true
+ },
+ {
+  "id": "tissot-seastar-t066",
+  "marque": "Tissot",
+  "modele": "Seastar 1000, réf. T066",
+  "prix": 1200,
+  "diametre": 42,
+  "reserve": "",
+  "etat_court": "",
+  "etat": "",
+  "intro": "",
+  "photos": [
+   "tissot-seastar-t066.webp"
+  ],
+  "og": "og-tissot-seastar-t066.jpg",
+  "boitier_px": null,
+  "specs": [],
+  "vendue": true
+ }
+]
